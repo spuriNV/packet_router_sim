@@ -1,0 +1,13 @@
+build/
+*.o
+*.a
+*.so
+*.dylib
+router_sim
+.DS_Store
+cmake-build-*/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
