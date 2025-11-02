@@ -197,10 +197,3 @@ packet_router_sim/
 - Export statistics to file
 - Support for different packet types
 
-## 📝 License
-
-This is a demonstration project for educational purposes.
-
----
-
-**Note**: This simulator is inspired by how network switches/routers handle packet flows internally, similar to Nokia's photonic switch architecture.
