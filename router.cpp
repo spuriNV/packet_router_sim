@@ -10,8 +10,9 @@ Router::Router(size_t num_output_queues)
     for (size_t i = 0; i < num_output_queues; ++i) {
         std::string port_name = "eth" + std::to_string(i);
         output_queues_[port_name] = std::queue<Packet>();
-        output_mutexes_[port_name] = std::mutex();
-        output_cvs_[port_name] = std::condition_variable();
+        // Use try_emplace to default-construct mutex and condition_variable
+        output_mutexes_.try_emplace(port_name);
+        output_cvs_.try_emplace(port_name);
     }
     
     // Initialize stats

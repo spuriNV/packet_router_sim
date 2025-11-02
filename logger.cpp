@@ -40,7 +40,6 @@ void Logger::printStats() {
     uint64_t current_dropped = stats.packets_dropped.load();
     
     uint64_t delta_processed = current_processed - last_packets_processed_;
-    uint64_t delta_dropped = current_dropped - last_packets_dropped_;
     
     double pps = (delta_processed * 1000.0) / elapsed;
     
